@@ -1,0 +1,188 @@
+@import "tailwindcss";
+
+body { background-color: #f3f4f6 !important; }
+
+:root {
+    --grid-color: rgba(0, 0, 0, 0.07);
+    --dot-color: rgba(0, 0, 0, 0.1);
+}
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+    --font-heading: 'Outfit', 'Inter', sans-serif;
+    
+    --color-primary: #FF0F67;
+    --color-primary-content: #fff;
+    --color-secondary: #FFF07C;
+    --color-secondary-content: #0A0A0A;
+    --color-accent: #439775;
+    --color-accent-content: #0A0A0A;
+    --color-neutral: #222222;
+    --color-neutral-content: #FFFFFF;
+    --color-base-100: #f0f0f0;
+    --color-base-200: #ffffff;
+    --color-base-300: #F2F2F2;
+    --color-base-content: #0A0A0A;
+    --color-info: #3ABFF8;
+    --color-success: #36D399;
+    --color-warning: #FBBD23;
+    --color-error: #F87272;
+    --color-highlight: #454ADE;
+    --color-muted: #777777;
+    --color-border: #e5e7eb;
+    --color-input: #e5e7eb;
+    --color-ring: #FF0F67;
+
+    --color-hightlight-light: #DADBF8;
+    --color-accent-light: #D9EAE3;
+    --color-primary-light: #FFCFE1;
+    --color-secondary-light: #FFFCE5;
+
+    --font-display: 'Outfit', sans-serif;
+    --font-sans: 'Inter Tight', sans-serif;
+}
+
+/* Custom Utilities or Component Styles */
+@layer components {
+    .btn-premium {
+        @apply inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl font-bold transition-all active:scale-95 disabled:opacity-50 disabled:pointer-events-none;
+    }
+    
+    .btn-primary {
+        @apply inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl font-bold transition-all active:scale-95 disabled:opacity-50 disabled:pointer-events-none bg-primary text-white shadow-lg shadow-indigo-200 hover:bg-primary/90 hover:shadow-indigo-300;
+    }
+    
+    .btn-outline {
+        @apply inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl font-bold transition-all active:scale-95 disabled:opacity-50 disabled:pointer-events-none border-2 border-primary/20 text-primary hover:bg-primary/5 hover:border-primary/40;
+    }
+    
+    .card-modern {
+        @apply bg-white border border-border rounded-2xl p-6 transition-all duration-300 hover:shadow-[0_20px_50px_rgba(0,0,0,0.05)] hover:-translate-y-1;
+    }
+    
+    .heading-gradient {
+        @apply text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary;
+    }
+}
+
+@layer utilities {
+    .glass-effect {
+        @apply bg-white/80 backdrop-blur-md border-white/20;
+    }
+
+    /* Premium Hero Styles */
+    .hero-premium {
+        @apply relative bg-white min-h-[600px] flex items-center justify-center overflow-hidden py-24;
+    }
+
+    .hero-grid {
+        @apply absolute inset-0;
+        background-image: 
+            linear-gradient(var(--grid-color) 1px, transparent 1px),
+            linear-gradient(to right, var(--grid-color) 1px, transparent 1px);
+        background-size: 80px 80px;
+        background-position: center center;
+        mask-image: radial-gradient(ellipse at center, black 20%, transparent 80%);
+    }
+
+    .hero-dots {
+        @apply absolute inset-0;
+        background-image: radial-gradient(var(--dot-color) 2px, transparent 2px);
+        background-size: 80px 80px;
+        background-position: center center;
+        mask-image: radial-gradient(ellipse at center, black 20%, transparent 80%);
+    }
+
+    .hero-glow {
+        @apply absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[120%] h-[120%] pointer-events-none;
+        background: radial-gradient(circle at center, rgba(255,255,255,1) 0%, rgba(255,255,255,0) 60%);
+        animation: breathe 8s ease-in-out infinite;
+    }
+
+    @keyframes breathe {
+        0%, 100% { transform: translate(-50%, -50%) scale(1); opacity: 0.8; }
+        50% { transform: translate(-50%, -50%) scale(1.1); opacity: 1; }
+    }
+
+    .hero-title-premium {
+        @apply font-extrabold tracking-tighter leading-[0.95];
+        font-size: clamp(3rem, 8vw, 6rem);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    /* Disable all marquee animations */
+    .marquee-track,
+    .marquee-reverse {
+        animation: none !important;
+        transform: none !important;
+    }
+
+    /* Disable hero slider auto-rotation */
+    .hero-slide {
+        transition: none !important;
+        animation: none !important;
+    }
+
+    /* Disable floating orb animations */
+    .floating-orb,
+    .float-animation {
+        animation: none !important;
+    }
+
+    /* Disable scroll-triggered slide-up animations */
+    .animate-on-scroll {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+    }
+
+    /* Disable product card hover tilt */
+    .tilt-card {
+        transform: none !important;
+        transition: none !important;
+    }
+
+    /* Disable skeleton pulse */
+    .skeleton-pulse {
+        animation: none !important;
+        background: rgba(255,255,255,0.1) !important;
+    }
+
+    /* Disable confetti */
+    .confetti-piece {
+        display: none !important;
+    }
+
+    /* Keep opacity transitions but make them instant */
+    * {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+    }
+}
+
+/* Background Gradient Animations */
+@keyframes moving-gradient {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.animate-moving-gradient {
+    background-size: 200% 200%;
+    animation: moving-gradient 5s ease infinite;
+}
+
+.bg-gradient-mesh {
+    background-image: radial-gradient(circle at 0% 0%, #4f46e5 0%, transparent 50%),
+                      radial-gradient(circle at 100% 0%, #7c3aed 0%, transparent 50%),
+                      radial-gradient(circle at 100% 100%, #0ea5e9 0%, transparent 50%),
+                      radial-gradient(circle at 0% 100%, #ec4899 0%, transparent 50%);
+}
