@@ -119,8 +119,8 @@ return [
             'dsn' => env('MONGODB_URI'),
             'database' => env('MONGODB_DATABASE', 'coolzone_mongo'),
             'options' => [
-                                'serverSelectionTimeoutMS' => 5000,
-                'tlsAllowInvalidCertificates' => true,
+                'serverSelectionTimeoutMS' => 5000,
+                'tlsAllowInvalidCertificates' => env('APP_ENV') === 'local',
             ]
         ],
 
