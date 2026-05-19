@@ -33,7 +33,7 @@ class PaymentService
             $intent = \Stripe\PaymentIntent::create([
                 'amount'   => (int) ($amount * 100), // in paise/cents
                 'currency' => 'inr',
-                'metadata' => ['integration' => 'coolzone_ecommerce'],
+                'metadata' => ['integration' => 'electrohub_ecommerce'],
             ]);
 
             return [

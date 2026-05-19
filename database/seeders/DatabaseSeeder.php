@@ -18,9 +18,9 @@ class DatabaseSeeder extends Seeder
             SettingsSeeder::class,
         ]);
 
-        $this->command->info('✅ CoolZone database seeded successfully!');
+        $this->command->info('✅ ElectroHub database seeded successfully!');
         $this->command->info('');
-        $this->command->info('Admin: admin@coolzone.com / password');
-        $this->command->info('Customer: customer@coolzone.com / password');
+        $this->command->info('Admin: admin@electrohub.com / password');
+        $this->command->info('Customer: customer@electrohub.com / password');
     }
 }

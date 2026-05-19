@@ -1,6 +1,6 @@
 @extends('customer.layouts.app')
 
-@section('title', 'Search Results for "' . $query . '" — CoolZone')
+@section('title', 'Search Results for "' . $query . '" — ElectroHub')
 
 @section('content')
 <div class="max-w-7xl mx-auto px-4 lg:px-8 py-12">

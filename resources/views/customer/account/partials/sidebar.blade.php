@@ -20,7 +20,7 @@
             @endif
         </div>
         <p class="font-black text-gray-900 text-base tracking-tight">{{ auth()->user()->name }}</p>
-        <p class="text-[9px] font-black text-gray-300 uppercase tracking-[.2em] mt-1">CoolZone Member</p>
+        <p class="text-[9px] font-black text-gray-300 uppercase tracking-[.2em] mt-1">ElectroHub Member</p>
     </div>
 
     {{-- Navigation --}}

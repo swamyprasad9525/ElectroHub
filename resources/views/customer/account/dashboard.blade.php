@@ -1,5 +1,5 @@
 @extends('customer.layouts.app')
-@section('title', 'My Account — CoolZone')
+@section('title', 'My Account — ElectroHub')
 
 @section('content')
 <style>

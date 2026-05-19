@@ -1,6 +1,6 @@
 @extends('customer.layouts.app')
 
-@section('title', 'CoolZone — Best Electronics Online')
+@section('title', 'ElectroHub — Best Electronics Online')
 
 @push('styles')
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
@@ -316,7 +316,7 @@
     <div class="max-w-7xl mx-auto px-4 lg:px-8 relative z-10">
         <div class="grid lg:grid-cols-2 gap-16 items-center">
             <div>
-                <span class="text-primary font-black text-xs uppercase tracking-[0.4em] mb-4 block">The CoolZone Advantage</span>
+                <span class="text-primary font-black text-xs uppercase tracking-[0.4em] mb-4 block">The ElectroHub Advantage</span>
                 <h2 class="text-5xl font-black text-white tracking-tighter leading-[1.1] mb-6">Redefining Premium Electronics.</h2>
                 <p class="text-gray-400 text-lg mb-10 max-w-lg">We don't just sell gadgets; we provide a curated experience of cutting-edge technology for those who demand the best.</p>
                 

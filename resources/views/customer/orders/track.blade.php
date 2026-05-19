@@ -1,6 +1,6 @@
 @extends('customer.layouts.app')
 
-@section('title', 'Locate Your Order — CoolZone')
+@section('title', 'Locate Your Order — ElectroHub')
 
 @section('content')
 <div class="max-w-4xl mx-auto px-4 py-20 lg:px-8">
@@ -26,7 +26,7 @@
                     <div class="flex -space-x-3">
                         @foreach(['visa', 'mastercard', 'paypal'] as $p)
                         <div class="w-8 h-8 rounded-full bg-white/10 border border-white/5 flex items-center justify-center backdrop-blur-sm">
-                            <span class="text-[8px] font-bold opacity-50">CZ</span>
+                            <span class="text-[8px] font-bold opacity-50">EH</span>
                         </div>
                         @endforeach
                     </div>
@@ -42,7 +42,7 @@
                 <div class="space-y-6">
                     <div>
                         <label class="block text-[10px] font-black text-gray-400 uppercase tracking-[0.2em] mb-3">Order Number</label>
-                        <input type="text" name="order_number" required placeholder="CZ-XXXXX"
+                        <input type="text" name="order_number" required placeholder="EH-XXXXX"
                                class="w-full px-6 py-4 bg-gray-50 border-transparent rounded-[1.5rem] text-sm font-black focus:bg-white focus:ring-4 focus:ring-indigo-100 transition-all placeholder:text-gray-200">
                     </div>
                     <div>
@@ -65,7 +65,7 @@
                     </div>
                     <div>
                         <h4 class="text-xs font-black text-gray-900 uppercase tracking-tight mb-1">Finding your ID</h4>
-                        <p class="text-[10px] text-gray-400 font-bold leading-relaxed">Check your order confirmation email for the unique ID starting with <span class="text-primary">CZ-</span>.</p>
+                        <p class="text-[10px] text-gray-400 font-bold leading-relaxed">Check your order confirmation email for the unique ID starting with <span class="text-primary">EH-</span>.</p>
                     </div>
                 </div>
             </div>

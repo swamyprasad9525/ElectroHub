@@ -2,7 +2,7 @@
 <html>
 <head>
     <meta charset="utf-8">
-    <title>Order Update — CoolZone</title>
+    <title>Order Update — ElectroHub</title>
     <style>
         body { font-family: Arial, sans-serif; background: #f1f5f9; margin: 0; padding: 20px; }
         .container { max-width: 560px; margin: 0 auto; background: white; border-radius: 16px; overflow: hidden; }
@@ -61,7 +61,7 @@
         </div>
 
         <div class="footer">
-            <p>© {{ date('Y') }} CoolZone • support@coolzone.com</p>
+            <p>© {{ date('Y') }} ElectroHub • support@electrohub.com</p>
         </div>
     </div>
 </body>

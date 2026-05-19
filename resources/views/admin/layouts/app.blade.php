@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="csrf-token" content="{{ csrf_token() }}">
-    <title>@yield('title', 'Admin') — CoolZone Admin</title>
+    <title>@yield('title', 'Admin') — ElectroHub Admin</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preload" as="style" 
@@ -43,10 +43,10 @@
             <!-- Logo -->
             <div class="flex items-center gap-3 px-6 py-6 border-b border-slate-800/50 h-20 shrink-0">
                 <div class="w-8 h-8 bg-gradient-to-br from-blue-500 to-indigo-600 rounded-lg flex items-center justify-center shadow-lg shadow-blue-500/20 shrink-0">
-                    <span class="text-white font-black text-sm">CZ</span>
+                    <span class="text-white font-black text-sm">EH</span>
                 </div>
                 <div x-show="sidebarOpen" x-transition:enter="transition ease-out duration-300" x-transition:enter-start="opacity-0 -translate-x-4" x-transition:enter-end="opacity-100 translate-x-0" class="overflow-hidden">
-                    <p class="font-black text-white text-lg tracking-tighter leading-none">CoolZone</p>
+                    <p class="font-black text-white text-lg tracking-tighter leading-none">ElectroHub</p>
                     <p class="text-[10px] text-slate-500 font-bold uppercase tracking-widest mt-1">Elite Admin</p>
                 </div>
             </div>
@@ -154,7 +154,7 @@
                 </div>
 
                 <footer class="h-14 border-t border-gray-100 px-8 flex items-center justify-between text-[10px] font-black text-gray-400 uppercase tracking-widest shrink-0">
-                    <span>CoolZone Elite Panel</span>
+                    <span>ElectroHub Elite Panel</span>
                     <div class="flex gap-4">
                         <a href="#" class="hover:text-blue-600 transition-colors">Privacy</a>
                         <a href="#" class="hover:text-blue-600 transition-colors">Support</a>

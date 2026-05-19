@@ -3,7 +3,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>CoolZone — Best Electronics Store</title>
+    <title>ElectroHub — Best Electronics Store</title>
 
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -163,7 +163,7 @@
                 <div class="w-5 h-5 bg-black rounded flex items-center justify-center">
                     <div class="w-2 h-2 bg-white rotate-45"></div>
                 </div>
-                <span class="font-bold text-black text-sm tracking-tight">CoolZone</span>
+                <span class="font-bold text-black text-sm tracking-tight">ElectroHub</span>
             </div>
             
             <nav class="hidden md:flex items-center gap-6 px-2">

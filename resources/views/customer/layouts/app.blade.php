@@ -4,8 +4,8 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="csrf-token" content="{{ csrf_token() }}">
-    <title>@yield('title', config('app.name', 'CoolZone')) — Electronics Store</title>
-    <meta name="description" content="@yield('meta_description', 'Shop the latest electronics — Smartphones, Laptops, Audio, TVs and more at CoolZone.')">
+    <title>@yield('title', config('app.name', 'ElectroHub')) — Electronics Store</title>
+    <meta name="description" content="@yield('meta_description', 'Shop the latest electronics — Smartphones, Laptops, Audio, TVs and more at ElectroHub.')">
 
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -16,7 +16,7 @@
     <script defer src="https://unpkg.com/@alpinejs/collapse@3.x.x/dist/cdn.min.js"></script>
     @vite(['resources/css/app.css', 'resources/js/app.js'])
     <script>
-        window.CoolZoneConfig = {
+        window.ElectroHubConfig = {
             cartAddUrl: "{{ route('api.cart.add') }}",
             filterUrl: "{{ route('api.products.filter') }}",
             searchAutocompleteUrl: "{{ route('api.search.autocomplete') }}"
@@ -79,9 +79,9 @@
                 {{-- Logo Area --}}
                 <a href="/" class="flex items-center gap-2 group shrink-0">
                     <div class="w-8 h-8 bg-black rounded-lg flex items-center justify-center text-white shadow-lg transition-transform group-hover:rotate-6">
-                        <span class="text-sm font-black tracking-tighter">CZ</span>
+                        <span class="text-sm font-black tracking-tighter">EH</span>
                     </div>
-                    <span class="text-lg font-bold text-black tracking-tight hidden sm:block">CoolZone</span>
+                    <span class="text-lg font-bold text-black tracking-tight hidden sm:block">ElectroHub</span>
                 </a>
 
                 {{-- Centered Nav Links (NavItems) --}}
@@ -148,7 +148,7 @@
             <div x-show="mobileMenuOpen" x-transition.opacity class="absolute inset-0 bg-black/20 backdrop-blur-sm" @click="mobileMenuOpen = false"></div>
             <div x-show="mobileMenuOpen" x-transition:enter="transition ease-out duration-300" x-transition:enter-start="-translate-x-full" x-transition:enter-end="translate-x-0" class="relative w-80 h-full bg-white shadow-2xl flex flex-col p-8">
                 <div class="flex items-center justify-between mb-12">
-                    <span class="text-xl font-black tracking-tight">CoolZone</span>
+                    <span class="text-xl font-black tracking-tight">ElectroHub</span>
                     <button @click="mobileMenuOpen = false" class="text-gray-400"><svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg></button>
                 </div>
                 <nav class="space-y-6">

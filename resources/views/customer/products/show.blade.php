@@ -1,5 +1,5 @@
 @extends('customer.layouts.app')
-@section('title', $product->name . ' — CoolZone')
+@section('title', $product->name . ' — ElectroHub')
 @section('meta_description', Str::limit(strip_tags($product->description), 160))
 
 @section('content')

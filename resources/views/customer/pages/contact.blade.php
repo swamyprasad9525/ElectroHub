@@ -17,7 +17,7 @@
                     </div>
                     <div>
                         <h4 class="font-black text-gray-900 uppercase tracking-widest text-xs mb-1">Email Us</h4>
-                        <p class="text-gray-600 font-bold">support@coolzone.com</p>
+                        <p class="text-gray-600 font-bold">support@electrohub.com</p>
                         <p class="text-gray-400 text-sm mt-1">24/7 Response guaranteed</p>
                     </div>
                 </div>

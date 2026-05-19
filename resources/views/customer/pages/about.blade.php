@@ -1,6 +1,6 @@
 @extends('customer.layouts.app')
 
-@section('title', 'Our Story — CoolZone')
+@section('title', 'Our Story — ElectroHub')
 
 @section('content')
 <div class="overflow-hidden">
@@ -18,7 +18,7 @@
                     Redefining the <span class="text-primary">Digital</span> Experience.
                 </h1>
                 <p class="text-xl text-gray-500 font-medium leading-relaxed mb-12">
-                    CoolZone was born from a simple observation: technology is moving faster than ever, but the way we buy it hasn't changed in a decade. We're here to fix that.
+                    ElectroHub was born from a simple observation: technology is moving faster than ever, but the way we buy it hasn't changed in a decade. We're here to fix that.
                 </p>
                 <div class="flex flex-wrap gap-6">
                     <div class="bg-white p-6 rounded-3xl border border-gray-100 shadow-xl shadow-indigo-50/50">
@@ -103,7 +103,7 @@
                 <div class="absolute inset-0 bg-gradient-to-r from-primary to-secondary opacity-50"></div>
                 <div class="relative z-10">
                     <h3 class="text-4xl md:text-5xl font-black tracking-tighter mb-8 leading-none">Ready to upgrade your life?</h3>
-                    <p class="text-white/70 font-medium mb-10 max-w-xl mx-auto">Join thousands of others who have discovered the CoolZone difference. Premium technology, delivered with care.</p>
+                    <p class="text-white/70 font-medium mb-10 max-w-xl mx-auto">Join thousands of others who have discovered the ElectroHub difference. Premium technology, delivered with care.</p>
                     <a href="{{ route('products.index') }}" class="inline-flex items-center gap-3 bg-white text-primary px-10 py-5 rounded-3xl font-black uppercase tracking-widest text-xs hover:scale-105 active:scale-95 transition-all shadow-2xl shadow-indigo-900/20">
                         Browse the Catalog
                         <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>

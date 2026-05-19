@@ -1,5 +1,5 @@
 @extends('customer.layouts.app')
-@section('title', 'Order #' . $order->order_number . ' — CoolZone')
+@section('title', 'Order #' . $order->order_number . ' — ElectroHub')
 
 @section('content')
 <style>

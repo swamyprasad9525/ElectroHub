@@ -1,13 +1,13 @@
 @extends('customer.layouts.app')
 
-@section('title', 'About Us — CoolZone')
+@section('title', 'About Us — ElectroHub')
 
 @section('content')
 <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
     <div class="text-center mb-20">
         <h1 class="text-5xl font-black text-gray-900 mb-6">Redefining Tech Shopping.</h1>
         <p class="text-xl text-gray-500 max-w-2xl mx-auto leading-relaxed">
-            CoolZone is the premier destination for high-end electronics, curated with precision and delivered with a premium touch.
+            ElectroHub is the premier destination for high-end electronics, curated with precision and delivered with a premium touch.
         </p>
     </div>
 
@@ -22,7 +22,7 @@
         <div class="space-y-8">
             <h2 class="text-3xl font-black text-gray-900 leading-tight">Driven by Quality,<br>Inspired by Innovation.</h2>
             <p class="text-gray-600 leading-relaxed text-lg">
-                Founded in 2024, CoolZone started with a simple mission: to bridge the gap between complex technology and everyday consumers. We believe that buying electronics should be as exciting as unboxing them.
+                Founded in 2024, ElectroHub started with a simple mission: to bridge the gap between complex technology and everyday consumers. We believe that buying electronics should be as exciting as unboxing them.
             </p>
             <div class="grid sm:grid-cols-2 gap-8">
                 <div>

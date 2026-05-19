@@ -88,7 +88,7 @@
                             <img src="{{ $item->product->primary_image_url }}" alt="{{ $item->product->name }}" class="w-full h-full object-contain">
                         </div>
                         <div class="flex-1">
-                            <p class="text-[9px] font-black text-primary uppercase tracking-widest mb-1">{{ $item->product->brand->name ?? 'CoolZone' }}</p>
+                            <p class="text-[9px] font-black text-primary uppercase tracking-widest mb-1">{{ $item->product->brand->name ?? 'ElectroHub' }}</p>
                             <h4 class="text-lg font-black text-gray-900 tracking-tight leading-snug">{{ $item->product->name }}</h4>
                             <div class="flex items-center gap-4 mt-2">
                                 <span class="text-xs font-bold text-gray-400">Qty: {{ $item->quantity }}</span>

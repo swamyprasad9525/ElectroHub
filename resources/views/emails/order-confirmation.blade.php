@@ -3,7 +3,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Order Confirmed — CoolZone</title>
+    <title>Order Confirmed — ElectroHub</title>
     <style>
         body { font-family: 'Inter', Arial, sans-serif; background: #f1f5f9; margin: 0; padding: 20px; }
         .container { max-width: 620px; margin: 0 auto; background: white; border-radius: 16px; overflow: hidden; box-shadow: 0 4px 6px rgba(0,0,0,0.07); }
@@ -32,8 +32,8 @@
     <div class="container">
         <div class="header">
             <div class="logo">
-                <div class="logo-icon">CZ</div>
-                <span class="logo-text">CoolZone</span>
+                <div class="logo-icon">EH</div>
+                <span class="logo-text">ElectroHub</span>
             </div>
             <h1>Order Confirmed! 🎉</h1>
             <p>Thank you for your purchase, {{ $order->user->name }}!</p>
@@ -102,9 +102,9 @@
         </div>
 
         <div class="footer">
-            <p><strong>CoolZone Electronics</strong></p>
-            <p>Questions? Email us at support@coolzone.com or call +91 98765 43210</p>
-            <p style="margin-top:12px">© {{ date('Y') }} CoolZone. All rights reserved.</p>
+            <p><strong>ElectroHub Electronics</strong></p>
+            <p>Questions? Email us at support@electrohub.com or call +91 98765 43210</p>
+            <p style="margin-top:12px">© {{ date('Y') }} ElectroHub. All rights reserved.</p>
         </div>
     </div>
 </body>

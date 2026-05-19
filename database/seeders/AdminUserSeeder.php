@@ -11,10 +11,10 @@ class AdminUserSeeder extends Seeder
     public function run(): void
     {
         User::updateOrCreate(
-            ['email' => 'admin@coolzone.com'],
+            ['email' => 'admin@electrohub.com'],
             [
-                'name'              => 'CoolZone Admin',
-                'email'             => 'admin@coolzone.com',
+                'name'              => 'ElectroHub Admin',
+                'email'             => 'admin@electrohub.com',
                 'password'          => Hash::make('password'),
                 'role'              => 'admin',
                 'email_verified_at' => now(),
@@ -24,10 +24,10 @@ class AdminUserSeeder extends Seeder
 
         // Demo customer
         User::updateOrCreate(
-            ['email' => 'customer@coolzone.com'],
+            ['email' => 'customer@electrohub.com'],
             [
                 'name'              => 'John Customer',
-                'email'             => 'customer@coolzone.com',
+                'email'             => 'customer@electrohub.com',
                 'phone'             => '9876543210',
                 'password'          => Hash::make('password'),
                 'role'              => 'customer',

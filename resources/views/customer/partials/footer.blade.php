@@ -24,7 +24,7 @@
                 {{-- Brand Section --}}
                 <div class="flex flex-col items-start gap-6 max-w-xs">
                     <a href="{{ route('home') }}" class="flex items-center gap-2 group">
-                        <span class="text-4xl font-black text-gray-900 tracking-tighter leading-none">CoolZone</span>
+                        <span class="text-4xl font-black text-gray-900 tracking-tighter leading-none">ElectroHub</span>
                     </a>
                     <p class="text-gray-400 font-medium text-lg leading-snug">
                         Discover elite tech and lifestyle essentials. Curated for performance, designed for the future of your home and workspace.
@@ -79,7 +79,7 @@
         <div class="mt-12 flex flex-col md:flex-row justify-between items-center gap-6">
             <div class="flex items-center gap-8 order-2 md:order-1">
                 <p class="text-gray-500 text-sm font-bold">
-                    ©{{ date('Y') }} CoolZone Marketplace. All rights reserved.
+                    ©{{ date('Y') }} ElectroHub Marketplace. All rights reserved.
                 </p>
                 <div class="flex items-center gap-6">
                     <a href="#" class="text-gray-500 hover:text-black text-sm font-bold transition-colors">Privacy Policy</a>

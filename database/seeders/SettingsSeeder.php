@@ -10,8 +10,8 @@ class SettingsSeeder extends Seeder
     public function run(): void
     {
         $settings = [
-            'site_name'           => 'CoolZone',
-            'site_email'          => 'support@coolzone.com',
+            'site_name'           => 'ElectroHub',
+            'site_email'          => 'support@electrohub.com',
             'site_phone'          => '+91 98765 43210',
             'tax_rate'            => '18',
             'shipping_charge'     => '50',

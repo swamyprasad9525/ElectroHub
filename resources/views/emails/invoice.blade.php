@@ -27,7 +27,7 @@
 </head>
 <body>
     <div class="header">
-        <div class="logo">COOLZONE</div>
+        <div class="logo">ELECTROHUB</div>
         <div class="invoice-title">INVOICE</div>
     </div>
 
@@ -105,7 +105,7 @@
     </div>
 
     <div class="footer">
-        <p>CoolZone E-Commerce - Tech & Electronics<br>support@coolzone.com | +91 98765 43210</p>
+        <p>ElectroHub E-Commerce - Tech & Electronics<br>support@electrohub.com | +91 98765 43210</p>
     </div>
 </body>
 </html>

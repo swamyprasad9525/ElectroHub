@@ -1,13 +1,13 @@
 @extends('customer.layouts.app')
 
-@section('title', 'Contact Us — CoolZone')
+@section('title', 'Contact Us — ElectroHub')
 
 @section('content')
 <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
     <div class="grid lg:grid-cols-2 gap-16">
         
         <div>
-            <h1 class="text-5xl font-black text-gray-900 mb-6 leading-tight">Get in touch with<br>the <span class="text-blue-600">CoolZone</span> team.</h1>
+            <h1 class="text-5xl font-black text-gray-900 mb-6 leading-tight">Get in touch with<br>the <span class="text-blue-600">ElectroHub</span> team.</h1>
             <p class="text-gray-500 text-lg mb-12 max-w-md">Our support team is always here to help you with your order, product queries, or technical issues.</p>
             
             <div class="space-y-10">
@@ -22,7 +22,7 @@
                     <div class="w-14 h-14 bg-white rounded-2xl shadow-lg border border-gray-50 flex items-center justify-center text-2xl">📧</div>
                     <div>
                         <h3 class="font-black text-gray-900 mb-1">Email Us</h3>
-                        <p class="text-gray-500 text-sm">support@coolzone.com<br>info@coolzone.com</p>
+                        <p class="text-gray-500 text-sm">support@electrohub.com<br>info@electrohub.com</p>
                     </div>
                 </div>
                 <div class="flex gap-6">
